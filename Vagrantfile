@@ -1,5 +1,5 @@
 Vagrant.configure("2") do |config|
-  config.vm.box = "generic/debian10"
+  config.vm.box = "generic/debian12"
   config.vm.hostname = "dacomo"
   config.vm.provider "virtualbox" do |v|
     # v.gui = true
@@ -18,7 +18,7 @@ Vagrant.configure("2") do |config|
     sudo apt-get install -y net-tools
     sudo apt-get install -y apache2 apache2-doc
     sudo apt-get install -y libapache2-mod-php
-    sudo apt-get install -y php7.3 
+    sudo apt-get install -y php8.2 
   SHELL
 
 end
